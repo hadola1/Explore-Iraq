@@ -1,0 +1,267 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8f7f2;
+    color: #333;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #12372a;
+    padding: 20px 7%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #f5c16c;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f5c16c;
+}
+
+/* Home Section */
+#home {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+#home h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: #d6a84f;
+    color: #12372a;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/* General Sections */
+section:not(#home) {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+section h2 {
+    color: #12372a;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+footer {
+    background-color: #12372a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+
+/* Destinations */
+
+.subtitle {
+    color: #777;
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.card {
+    background-color: white;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #12372a;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    #home h1 {
+        font-size: 35px;
+    }
+
+    nav ul {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
+
+/* Governorate Page */
+
+#governorate-info {
+    min-height: 350px;
+    background: linear-gradient(rgba(18, 55, 42, 0.9), rgba(18, 55, 42, 0.9)),
+    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#governorate-info h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #f5c16c;
+}
+
+#governorate-info p {
+    font-size: 20px;
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+#landmarks {
+    min-height: 400px;
+}
+
+#landmarks .card {
+    border-bottom: 4px solid #d6a84f;
+}
+
+
+/* Landmark Cards */
+
+.landmark-card {
+    overflow: hidden;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 0 0 15px;
+}
+
+.landmark-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.landmark-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.landmark-card h3 {
+    padding: 12px 15px 5px;
+    color: #174d36;
+    font-size: 20px;
+}
+
+.landmark-card p {
+    padding: 0 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.image-credit {
+    display: block;
+    padding: 5px 15px;
+    font-size: 12px;
+    color: #777;
+    text-decoration: none;
+}
+
+.image-credit:hover {
+    color: #b58b36;
+    text-decoration: underline;
+}
